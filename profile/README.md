@@ -1,6 +1,4 @@
-## Hi there 👋
-
-<!--# IStack Labs
+# IStack Labs
 
 ### Intelligence. Integration. Innovation.
 
@@ -13,6 +11,10 @@
 IStack Labs is an independent research and engineering laboratory dedicated to the exploration, design, and development of intelligent, interoperable, secure, and governed technology systems.
 
 Our work bridges applied research and practical engineering, emphasizing scientific rigor, architectural integrity, responsible innovation, and sustainable technological advancement.
+
+## Mission
+
+To advance the development of intelligent technology systems through applied research, disciplined engineering, responsible innovation, and human accountability.
 
 ## Research & Engineering Domains
 
@@ -59,17 +61,10 @@ IStack Labs operates under a private-first, selectively open-source research and
 
 Founder | Applied AI Researcher | Data & Technology Executive
 
+Doctor of Business Administration — Business Intelligence
+
 ---
 
 *Engineering intelligence with purpose, discipline, and integrity.*
 
-© 2026 IStack Labs.
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+© 2026 IStack Labs. All rights reserved.
