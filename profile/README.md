@@ -55,6 +55,24 @@ To advance the development of intelligent technology systems through applied res
 
 IStack Labs operates under a private-first, selectively open-source research and development model. Repository access and licensing are determined independently for each project.
 
+### IStack Geo — Geospatial & Earth Intelligence
+
+IStack Geo is an emerging research and engineering domain dedicated to the intersection of Earth sciences, geospatial intelligence, scientific computing, and applied artificial intelligence.
+
+**Research and development areas:**
+
+- Geographic Information Systems (GIS)
+- Geological and terrain intelligence
+- Geospatial data engineering
+- Earth observation and remote sensing
+- Environmental intelligence and monitoring
+- Natural hazard analytics
+- Spatial artificial intelligence (GeoAI)
+- Distributed environmental sensing
+- Land and agricultural intelligence
+
+IStack Geo seeks to advance reproducible scientific research and develop practical technologies that transform geographic and environmental data into actionable intelligence.
+
 ## Founder
 
 **Dr. Irving Lopez**
